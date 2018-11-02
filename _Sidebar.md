@@ -1,1 +1,1 @@
-[HOME](https://github.com/rea-osaka/reti/wiki)
+* [HOME](https://github.com/rea-osaka/reti/wiki)
