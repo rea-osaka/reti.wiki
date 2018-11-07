@@ -30,17 +30,17 @@ RStudio等のR環境を立ち上げ、ダウンロードしたcsvファイルの
 ダウンロードした大阪府に関する１つのcsvファイルから、宅地（土地）についてのデータをRに取り込みます。
 
 まず、ダウンロードしたファイルがあるディレクトリをカレントディレクトリに設定します
-```
+```R
 > setwd("c:/somewhere/somedirectory/")
 ```
 
 retiパッケージを読み込みます
-```
+```R
 > library(reti)
 ```
 
 get_LOdata()関数の引数に取り込みたいCSVファイル名を渡します。
-```
+```R
 > osaka <- get_LOdata("27_Osaka Prefecture_20053_20182.csv")
 ```
 
@@ -48,12 +48,12 @@ get_LOdata()関数の引数に取り込みたいCSVファイル名を渡しま�
 ダウンロードした全国分のcsvファイル47個をまとめて、宅地（土地）についてのデータをRに取り込みます。
 
 まず、ダウンロードしたファイルがあるディレクトリをカレントディレクトリに設定します
-```
+```R
 > setwd("c:/somewhere/somedirectory/")
 ```
 
 retiパッケージを読み込みます
-```
+```R
 > library(reti)
 ```
 
@@ -67,8 +67,8 @@ retiのデータ読み込み関数は、いずれもファイルパスのベク�
 
 
 
-```
-> all_japan <- get_LOdata(dir(),timecount = T)
+```R
+> all_japan <- get_LOdata(dir(), timecount = T)
    user  system elapsed 
   97.53    8.76  104.70 
 ```
