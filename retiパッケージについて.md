@@ -4,8 +4,8 @@ retiでは、国土交通省が配布している不動産取引価格情報のC
 
 |種別類型|対応する関数|
 |:---|:---|
-|宅地（土地と建物）|get_LBdata()|
-|宅地（土地）|get_LOdata()|
-|中古マンション等|get_Mdata()|
-|農地・林地|get_FWdata()|
+|宅地（土地と建物）|reti_read_LB()|
+|宅地（土地）|reti_read_LO()|
+|中古マンション等|reti_read_MS()|
+|農地・林地|reti_read_FW()|
 
