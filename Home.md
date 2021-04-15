@@ -12,5 +12,5 @@ http://www.land.mlit.go.jp/webland/download.html
  * [retiのインストール](https://github.com/rea-osaka/reti/wiki/reti%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
  * [retiの使い方](https://github.com/rea-osaka/reti/wiki/reti%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
  * [retiの関数一覧](https://github.com/rea-osaka/reti/wiki/reti%E3%81%AE%E9%96%A2%E6%95%B0%E4%B8%80%E8%A6%A7)
-
+ * [拡張パッケージ retiex について](https://github.com/rea-osaka/reti/wiki/retiex%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8)
 
